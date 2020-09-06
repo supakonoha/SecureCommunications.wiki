@@ -2,7 +2,7 @@ We are going to create an iOS project that integrates SecureCommunications libra
 
 # Getting Started
 
-Open Xcode and create a new Project -> iOS -> App. Put the name you want, selecting `SwiftUI` on `Interface`, `SwiftUI App` on `Life Cycle` and `Swift` on `Language` and create it.
+Open Xcode 12 and create a new Project -> iOS -> App. Put the name you want, selecting `SwiftUI` on `Interface`, `SwiftUI App` on `Life Cycle` and `Swift` on `Language` and create it.
 
 # Add SecureCommunications
 
@@ -136,3 +136,7 @@ struct ContentView_Previews: PreviewProvider {
 # Note
 
 Remember, you cannot use Simulator with this app because Secure Enclave works only on real devices.
+
+# Testing our app
+
+You can launch on a real device with iOS 14 and if everything works fine, you should see a `Hello, world!` on the screen.
