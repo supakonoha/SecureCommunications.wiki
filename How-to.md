@@ -8,6 +8,13 @@ Open Xcode and create a new Project -> iOS -> App. Put the name you want, select
 
 On `File` menu, select `Swift Packages` and `Add Package Dependency`. Introduce the URL of the library repository `https://github.com/supakonoha/SecureCommunications` and select `Up to Next Major` version `1.0.0` and add it to your app target.
 
+# Implement the call to `hello` endpoint
+
+We are going to create a new Swift class into the project `ContentViewModel` that will manage the communication with the server:
+
+```swift
+```
+
 
 
 
