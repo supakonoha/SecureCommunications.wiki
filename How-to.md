@@ -103,7 +103,7 @@ bpi8VRLHlfbq/yDTm32AOAtVQ7rF7dsKen0d+sRJxQIMG3Q+/wejozGhvA==
 
 You should have into consideration:
 
-* In this class we define `message` that will be used on the view and we connect with the server.
+* In this class we define `message` that will be used on the view and updates the view when we receive data from server.
 * We are using `192.168.0.2` as IP address of our server. Please, modify with your server IP address.
 * We are adding a `X-PublicKey` header into the request where we are passing our public key in PEM representation and encoded on Base64. The server is waiting this header.
 * For decrypting we are using the server public key. This is an example but in your final project, please, manage it in a secure way.
