@@ -16,6 +16,6 @@ We are going to create a new Swift class into the project `ContentViewModel` tha
 ```
 
 
+# Note
 
-
-
+Remember, you cannot use Simulator with this app because Secure Enclave works only on real devices.
